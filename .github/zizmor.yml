@@ -9,12 +9,14 @@ rules:
     config:
       policies:
         "*": ref-pin
-  # Only allow actions from these trusted owners; add new owners deliberately.
+  # Only allow actions and pre-commit hook repos from these trusted owners; add
+  # new owners deliberately.
   forbidden-uses:
     config:
       allow:
         - actions/*
         - astral-sh/*
+        - pre-commit/*
         - zizmorcore/*
   # Requiring an explicit name on every job/step is stylistic noise for this repo.
   anonymous-definition:
